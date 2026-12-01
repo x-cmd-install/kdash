@@ -14,11 +14,11 @@ x install kdash
 
 ## 代码洞察
 
-合计: **33,919** 行代码（覆盖前 5 种语言、共 **100** 个文件）。
+合计: **34,166** 行代码（覆盖前 5 种语言、共 **100** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Rust | 25,469 | 575 | 2,840 | 56 |
+| Rust | 25,716 | 578 | 2,858 | 56 |
 | Yaml | 6,889 | 46 | 8 | 32 |
 | Python | 708 | 31 | 120 | 8 |
 | Sh | 361 | 98 | 62 | 2 |
@@ -30,7 +30,7 @@ x install kdash
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/2 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/3 approved changesets -- score normalized to 0
 - **Dangerous-Workflow** (0/10) — dangerous workflow patterns detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -42,8 +42,8 @@ x install kdash
 
 ## 发布
 
-- **最新版本**: `v2.1.1` (2026-07-22)
-- **最近提交**: 2026-08-27
+- **最新版本**: `v2.1.2` (2026-11-30)
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 28 个
 
 ## 流行度
@@ -52,51 +52,51 @@ x install kdash
 
 ## 累计统计
 
-- **发布数**: 49 · **已合并 PR**: 200 · **开放 PR**: 5 · **已关闭 issue**: 114 · **开放 issue**: 1 · **提交数**: 1059
+- **发布数**: 50 · **已合并 PR**: 206 · **开放 PR**: 5 · **已关闭 issue**: 115 · **开放 issue**: 0 · **提交数**: 1076
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-10-01 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-01 | 0 | 0 | 5 | 0 | 1 | 0 |
-| last180d | 2026-06-03 | 5 | 32 | 5 | 7 | 1 | 71 |
-| 360d | 2025-12-05 | 9 | 45 | 5 | 10 | 1 | 200 |
-| last720d | 2024-12-10 | 10 | 48 | 5 | 18 | 1 | 264 |
+| 30d | 2026-11-01 | 1 | 1 | 5 | 1 | 0 | 6 |
+| last60d | 2026-10-02 | 1 | 2 | 5 | 1 | 0 | 7 |
+| 90d | 2026-09-02 | 1 | 6 | 5 | 1 | 0 | 11 |
+| last180d | 2026-06-04 | 6 | 38 | 5 | 8 | 0 | 82 |
+| 360d | 2025-12-06 | 10 | 51 | 5 | 11 | 0 | 211 |
+| last720d | 2024-12-11 | 11 | 54 | 5 | 19 | 0 | 281 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [install.ps1](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/install.ps1) | 7.4 KiB | `other` |
-| [install.ps1.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/install.ps1.sha256) | 78 B | `other` |
-| [install.sh](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/install.sh) | 11.3 KiB | `other` |
-| [install.sh.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/install.sh.sha256) | 77 B | `other` |
-| [kdash-aarch64-gnu.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-aarch64-gnu.sha256) | 91 B | `other` |
-| [kdash-aarch64-gnu.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-aarch64-gnu.tar.gz) | 5.7 MiB | `native/linux/arm64/glibc` |
-| [kdash-aarch64-musl.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-aarch64-musl.sha256) | 92 B | `other` |
-| [kdash-aarch64-musl.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-aarch64-musl.tar.gz) | 5.8 MiB | `native/linux/arm64/musl` |
-| [kdash-armv6-gnu.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-armv6-gnu.sha256) | 89 B | `other` |
-| [kdash-armv6-gnu.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-armv6-gnu.tar.gz) | 5.6 MiB | `native/linux/arm/glibc` |
-| [kdash-armv6-musl.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-armv6-musl.sha256) | 90 B | `other` |
-| [kdash-armv6-musl.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-armv6-musl.tar.gz) | 5.8 MiB | `native/linux/arm/musl` |
-| [kdash-armv7-gnu.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-armv7-gnu.sha256) | 89 B | `other` |
-| [kdash-armv7-gnu.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-armv7-gnu.tar.gz) | 5.6 MiB | `native/linux/arm/glibc` |
-| [kdash-armv7-musl.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-armv7-musl.sha256) | 90 B | `other` |
-| [kdash-armv7-musl.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-armv7-musl.tar.gz) | 5.7 MiB | `native/linux/arm/musl` |
-| [kdash-linux-musl.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-linux-musl.sha256) | 90 B | `other` |
-| [kdash-linux-musl.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-linux-musl.tar.gz) | 6.2 MiB | `native/unknown` |
-| [kdash-linux.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-linux.sha256) | 85 B | `other` |
-| [kdash-linux.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-linux.tar.gz) | 6.1 MiB | `native/unknown` |
-| [kdash-macos-arm64.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-macos-arm64.sha256) | 91 B | `native/darwin/arm64` |
-| [kdash-macos-arm64.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-macos-arm64.tar.gz) | 5.4 MiB | `native/darwin/arm64` |
-| [kdash-macos.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-macos.sha256) | 85 B | `native/darwin/x64` |
-| [kdash-macos.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-macos.tar.gz) | 5.8 MiB | `native/darwin/x64` |
-| [kdash-windows-aarch64.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-windows-aarch64.sha256) | 65 B | `native/win/arm64` |
-| [kdash-windows-aarch64.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-windows-aarch64.tar.gz) | 5.7 MiB | `native/win/arm64` |
-| [kdash-windows.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-windows.sha256) | 65 B | `native/win/x64` |
-| [kdash-windows.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.1/kdash-windows.tar.gz) | 6.2 MiB | `native/win/x64` |
+| [install.ps1](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/install.ps1) | 7.4 KiB | `other` |
+| [install.ps1.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/install.ps1.sha256) | 78 B | `other` |
+| [install.sh](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/install.sh) | 11.3 KiB | `other` |
+| [install.sh.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/install.sh.sha256) | 77 B | `other` |
+| [kdash-aarch64-gnu.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-aarch64-gnu.sha256) | 91 B | `other` |
+| [kdash-aarch64-gnu.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-aarch64-gnu.tar.gz) | 6.0 MiB | `native/linux/arm64/glibc` |
+| [kdash-aarch64-musl.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-aarch64-musl.sha256) | 92 B | `other` |
+| [kdash-aarch64-musl.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-aarch64-musl.tar.gz) | 6.0 MiB | `native/linux/arm64/musl` |
+| [kdash-armv6-gnu.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv6-gnu.sha256) | 89 B | `other` |
+| [kdash-armv6-gnu.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv6-gnu.tar.gz) | 5.9 MiB | `native/linux/arm/glibc` |
+| [kdash-armv6-musl.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv6-musl.sha256) | 90 B | `other` |
+| [kdash-armv6-musl.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv6-musl.tar.gz) | 6.0 MiB | `native/linux/arm/musl` |
+| [kdash-armv7-gnu.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv7-gnu.sha256) | 89 B | `other` |
+| [kdash-armv7-gnu.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv7-gnu.tar.gz) | 5.8 MiB | `native/linux/arm/glibc` |
+| [kdash-armv7-musl.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv7-musl.sha256) | 90 B | `other` |
+| [kdash-armv7-musl.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv7-musl.tar.gz) | 5.9 MiB | `native/linux/arm/musl` |
+| [kdash-linux-musl.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux-musl.sha256) | 90 B | `other` |
+| [kdash-linux-musl.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux-musl.tar.gz) | 6.5 MiB | `native/unknown` |
+| [kdash-linux.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux.sha256) | 85 B | `other` |
+| [kdash-linux.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux.tar.gz) | 6.4 MiB | `native/unknown` |
+| [kdash-macos-arm64.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos-arm64.sha256) | 91 B | `native/darwin/arm64` |
+| [kdash-macos-arm64.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos-arm64.tar.gz) | 5.6 MiB | `native/darwin/arm64` |
+| [kdash-macos.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos.sha256) | 85 B | `native/darwin/x64` |
+| [kdash-macos.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos.tar.gz) | 6.1 MiB | `native/darwin/x64` |
+| [kdash-windows-aarch64.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows-aarch64.sha256) | 65 B | `native/win/arm64` |
+| [kdash-windows-aarch64.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows-aarch64.tar.gz) | 5.9 MiB | `native/win/arm64` |
+| [kdash-windows.sha256](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows.sha256) | 65 B | `native/win/x64` |
+| [kdash-windows.tar.gz](https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows.tar.gz) | 6.4 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -107,4 +107,4 @@ kdash 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T10:23:14Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:43:50Z._
