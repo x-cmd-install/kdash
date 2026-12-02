@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 78,
       "digest": "sha256:53b926f10c632dc05d878f55d1cefc00e74db6e1fff15dcbc9a3911b256bac97",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-11-30T14:43:24Z",
       "updated_at": "2026-11-30T14:43:25Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/install.ps1.sha256"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 77,
       "digest": "sha256:59b5e4752effc9b5eabe8a83257310ab6d780fa692003603e55e96e92560ab17",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-11-30T14:43:24Z",
       "updated_at": "2026-11-30T14:43:25Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/install.sh.sha256"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:5a205f4df363e8639751084a825f09f27252512ff3bc4ccd079abf7e6100906e",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-11-30T14:39:56Z",
       "updated_at": "2026-11-30T14:39:56Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-aarch64-gnu.sha256"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 92,
       "digest": "sha256:a32e822e9238740ce5f06e4dcae0d37d85ad2ecbc99a828ec5cc823623fe21f1",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-11-30T14:40:26Z",
       "updated_at": "2026-11-30T14:40:26Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-aarch64-musl.sha256"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 6264231,
       "digest": "sha256:36d567bdd496e3e44dfc17bc95ca7c2f94388d718f186b4da21a40570d7c26f0",
-      "download_count": 15,
+      "download_count": 16,
       "created_at": "2026-11-30T14:40:26Z",
       "updated_at": "2026-11-30T14:40:27Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-aarch64-musl.tar.gz"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:6ac7179d76dbbc37f50a713a4d0c716908e9409824afeaccbfeb684eb3b05d9f",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-11-30T14:43:13Z",
       "updated_at": "2026-11-30T14:43:13Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv6-gnu.sha256"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:b817ea81fefd55146f9f8600985c9829e59ef8d85543ac547c7fe0bb8f286aa8",
-      "download_count": 8,
+      "download_count": 9,
       "created_at": "2026-11-30T14:41:15Z",
       "updated_at": "2026-11-30T14:41:16Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv6-musl.sha256"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 89,
       "digest": "sha256:7377f1bae9a0672743b20b789bfb83a3e219e5e231fe1e0df3d56ce6639863e7",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-30T14:39:52Z",
       "updated_at": "2026-11-30T14:39:52Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv7-gnu.sha256"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:223c332509519621fb82738b9351bbbe6841f2ee57dd37de272ee24cd1e82ec9",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-30T14:39:05Z",
       "updated_at": "2026-11-30T14:39:06Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-armv7-musl.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 90,
       "digest": "sha256:c733693a7784f8a7fd0c13a878086cc4c0e7029bf6ad12221b29b26a34da6470",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-30T14:42:12Z",
       "updated_at": "2026-11-30T14:42:12Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux-musl.sha256"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 6805435,
       "digest": "sha256:bae0b300c61ac5a1b70745d970a95156963b82dff76d3ce65d960ea96268953d",
-      "download_count": 28,
+      "download_count": 37,
       "created_at": "2026-11-30T14:42:12Z",
       "updated_at": "2026-11-30T14:42:13Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux-musl.tar.gz"
@@ -715,7 +715,7 @@
       "state": "uploaded",
       "size": 85,
       "digest": "sha256:7b1e536876fab48c8cbcfd1266913644faddaa01d2f4a96718c4e61cc2b47616",
-      "download_count": 14,
+      "download_count": 18,
       "created_at": "2026-11-30T14:38:54Z",
       "updated_at": "2026-11-30T14:38:54Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 6729717,
       "digest": "sha256:bb30231367c8909aa4165f0bdec007a01a78a7e284fa3793ed9a4f85526b029c",
-      "download_count": 48,
+      "download_count": 65,
       "created_at": "2026-11-30T14:38:54Z",
       "updated_at": "2026-11-30T14:38:55Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-linux.tar.gz"
@@ -787,7 +787,7 @@
       "state": "uploaded",
       "size": 91,
       "digest": "sha256:5c64815e723f3aff8e7e78467163ad779272d56f47377bd56f8b396b4b07d270",
-      "download_count": 10,
+      "download_count": 12,
       "created_at": "2026-11-30T14:39:46Z",
       "updated_at": "2026-11-30T14:39:46Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos-arm64.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 5918926,
       "digest": "sha256:6b0aa17820d45bbe2d35d02236166e60189c3da007015df27eeaff8392334506",
-      "download_count": 126,
+      "download_count": 168,
       "created_at": "2026-11-30T14:39:46Z",
       "updated_at": "2026-11-30T14:39:47Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos-arm64.tar.gz"
@@ -859,7 +859,7 @@
       "state": "uploaded",
       "size": 85,
       "digest": "sha256:f11386d8e748c70ecdd1094b132a0137be568231d164c55b22d018ef11200b62",
-      "download_count": 10,
+      "download_count": 11,
       "created_at": "2026-11-30T14:38:14Z",
       "updated_at": "2026-11-30T14:38:15Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 6375844,
       "digest": "sha256:c9eec8df6a25f4a1b28de9a06b42e1f617d313e0521c6cac2e87727ac131154d",
-      "download_count": 15,
+      "download_count": 17,
       "created_at": "2026-11-30T14:38:14Z",
       "updated_at": "2026-11-30T14:38:15Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-macos.tar.gz"
@@ -931,7 +931,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:ccac9e21dd24f31fba90f314734cc11dac63f4c98895b0dc013a4506c5a3fb8f",
-      "download_count": 9,
+      "download_count": 10,
       "created_at": "2026-11-30T14:40:57Z",
       "updated_at": "2026-11-30T14:40:58Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows-aarch64.sha256"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 6209296,
       "digest": "sha256:8d91ffc07e11476598bbadabe2cee18bfb6fb8b9744977b724a4afe718a4797d",
-      "download_count": 16,
+      "download_count": 17,
       "created_at": "2026-11-30T14:40:57Z",
       "updated_at": "2026-11-30T14:40:58Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows-aarch64.tar.gz"
@@ -1003,7 +1003,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:a1bb89f4cddca00dd93caadb45357f7e9e7d080df84f5a561c0e0537f679788f",
-      "download_count": 21,
+      "download_count": 24,
       "created_at": "2026-11-30T14:42:37Z",
       "updated_at": "2026-11-30T14:42:37Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 6731460,
       "digest": "sha256:8a847a8f581697129bee102acbb55582a8f8bcf14a4fd4d52e962f41df0aaab3",
-      "download_count": 40,
+      "download_count": 53,
       "created_at": "2026-11-30T14:42:37Z",
       "updated_at": "2026-11-30T14:42:38Z",
       "browser_download_url": "https://github.com/kdash-rs/kdash/releases/download/v2.1.2/kdash-windows.tar.gz"
