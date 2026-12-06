@@ -1,9 +1,22 @@
 - repo: aur
+  srcname: kdash
+  binname: kdash
+  visiblename: kdash
+  version: 2.1.2
+  origversion: 2.1.2-1
+  status: newest
+  summary: A simple and fast dashboard for Kubernetes
+  maintainers:
+    - ogarcia@aur
+    - deepu105@aur
+  licenses:
+    - MIT
+- repo: aur
   srcname: kdash-bin
   binname: kdash-bin
   visiblename: kdash-bin
-  version: 2.1.1
-  origversion: 2.1.1-1
+  version: 2.1.2
+  origversion: 2.1.2-1
   status: newest
   summary: A simple and fast dashboard for Kubernetes
   maintainers:
@@ -27,25 +40,12 @@
   visiblename: KDash
   version: 2.1.1
   origversion: null
-  status: newest
+  status: outdated
   summary: A fast and simple dashboard for Kubernetes written in Rust.
-- repo: aur
-  srcname: kdash
-  binname: kdash
-  visiblename: kdash
-  version: 2.1.1
-  origversion: 2.1.1-1
-  status: newest
-  summary: A simple and fast dashboard for Kubernetes
-  maintainers:
-    - ogarcia@aur
-    - deepu105@aur
-  licenses:
-    - MIT
 - repo: homebrew
   srcname: kdash
   visiblename: kdash
-  version: 2.1.1
+  version: 2.1.2
   origversion: null
   status: newest
   summary: Simple and fast dashboard for Kubernetes
@@ -60,7 +60,7 @@
   srcname: sysutils/kdash
   binname: kdash
   visiblename: kdash
-  version: 2.1.1
+  version: 2.1.2
   origversion: null
   status: newest
   summary: A simple and fast dashboard for Kubernetes written in Rust
