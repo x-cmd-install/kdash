@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,560 · **Forks**: 99 · **Open issues**: 115 · **Contributors**: 15
+- **Stars**: 2,560 · **Forks**: 99 · **Open issues**: 116 · **Contributors**: 15
 
 ## Totals (cumulative)
 
-- **Releases**: 50 · **Merged PRs**: 206 · **Open PRs**: 5 · **Closed issues**: 115 · **Open issues**: 0 · **Commits**: 1076
+- **Releases**: 50 · **Merged PRs**: 206 · **Open PRs**: 5 · **Closed issues**: 115 · **Open issues**: 1 · **Commits**: 1076
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 1 | 1 | 5 | 1 | 0 | 6 |
-| last60d | 2026-10-09 | 1 | 2 | 5 | 1 | 0 | 7 |
-| 90d | 2026-09-09 | 1 | 4 | 5 | 1 | 0 | 9 |
-| last180d | 2026-06-11 | 6 | 30 | 5 | 7 | 0 | 58 |
-| 360d | 2025-12-13 | 10 | 51 | 5 | 11 | 0 | 211 |
-| last720d | 2024-12-18 | 11 | 54 | 5 | 19 | 0 | 281 |
+| 30d | 2026-11-09 | 1 | 1 | 5 | 1 | 1 | 6 |
+| last60d | 2026-10-10 | 1 | 2 | 5 | 1 | 1 | 7 |
+| 90d | 2026-09-10 | 1 | 4 | 5 | 1 | 1 | 9 |
+| last180d | 2026-06-12 | 6 | 30 | 5 | 7 | 1 | 58 |
+| 360d | 2025-12-14 | 10 | 51 | 5 | 11 | 1 | 211 |
+| last720d | 2024-12-19 | 11 | 54 | 5 | 19 | 1 | 281 |
 
 ## Release assets
 
@@ -107,4 +107,4 @@ Install metadata for kdash lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:29:16Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:03:49Z._
