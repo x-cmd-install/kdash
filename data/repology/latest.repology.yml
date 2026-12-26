@@ -38,9 +38,9 @@
 - repo: chocolatey
   binname: kdash
   visiblename: KDash
-  version: 2.1.1
+  version: 2.1.2
   origversion: null
-  status: outdated
+  status: newest
   summary: A fast and simple dashboard for Kubernetes written in Rust.
 - repo: homebrew
   srcname: kdash
@@ -123,5 +123,42 @@
   summary: Simple and fast dashboard for Kubernetes
   maintainers:
     - mail@beyermatthias.de
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: kdash
+  binname: kdash
+  visiblename: kdash
+  version: 2.1.2
+  origversion: 2.1.2-1
+  status: newest
+  summary: A simple and fast dashboard for Kubernetes
+  maintainers:
+    - ogarcia@aur
+    - deepu105@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: kdash-bin
+  binname: kdash-bin
+  visiblename: kdash-bin
+  version: 2.1.2
+  origversion: 2.1.2-1
+  status: newest
+  summary: A simple and fast dashboard for Kubernetes
+  maintainers:
+    - jaysonsantos@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: kdash-git
+  binname: kdash-git
+  visiblename: kdash-git
+  version: 0.0.1.r0.g0000000
+  origversion: 0.0.1.r0.g0000000-1
+  status: rolling
+  summary: A fast and simple dashboard for Kubernetes (git main)
+  maintainers:
+    - deepu105@aur
   licenses:
     - MIT
